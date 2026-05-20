@@ -1,0 +1,17 @@
+C = {
+    "bg":       "#2C4C97",
+    "panel":    "#243d7a",
+    "header":   "#162855",
+    "card":     "#1e3572",
+    "card2":    "#253d82",
+    "accent":   "#4e7de9",
+    "white":    "#ffffff",
+    "light":    "#b0c4f0",
+    "green":    "#2ecc71",
+    "orange":   "#f39c12",
+    "red":      "#e74c3c",
+    "blue":     "#3498db",
+    "purple":   "#9b59b6",
+    "gray":     "#7f8c8d",
+    "teal":     "#1abc9c",
+}
