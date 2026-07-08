@@ -1,0 +1,19 @@
+$kind: http-request
+name: Update Computer
+method: PUT
+url: '{{base_url}}/Computer/{{computer_id}}'
+headers:
+  - key: Session-Token
+    value: '{{session_token}}'
+  - key: App-Token
+    value: '{{app_token}}'
+  - key: Content-Type
+    value: application/json
+body:
+  type: json
+  content: |-
+    {
+      "input": {
+        "name": "Updated Computer"
+      }
+    }

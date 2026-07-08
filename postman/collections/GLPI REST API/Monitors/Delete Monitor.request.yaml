@@ -1,0 +1,11 @@
+$kind: http-request
+name: Delete Monitor
+method: DELETE
+url: '{{base_url}}/Monitor/{{monitor_id}}'
+headers:
+  - key: Session-Token
+    value: '{{session_token}}'
+  - key: App-Token
+    value: '{{app_token}}'
+  - key: Content-Type
+    value: application/json

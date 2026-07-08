@@ -1,0 +1,18 @@
+$kind: http-request
+name: Search Peripherals
+method: GET
+url: '{{base_url}}/search/Peripheral'
+headers:
+  - key: Session-Token
+    value: '{{session_token}}'
+  - key: App-Token
+    value: '{{app_token}}'
+  - key: Content-Type
+    value: application/json
+queryParams:
+  - key: 'criteria[0][field]'
+    value: '1'
+  - key: 'criteria[0][searchtype]'
+    value: contains
+  - key: 'criteria[0][value]'
+    value: ''

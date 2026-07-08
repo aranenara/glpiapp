@@ -1,0 +1,22 @@
+$kind: http-request
+name: Add Computer
+method: POST
+url: '{{base_url}}/Computer'
+headers:
+  - key: Session-Token
+    value: '{{session_token}}'
+  - key: App-Token
+    value: '{{app_token}}'
+  - key: Content-Type
+    value: application/json
+body:
+  type: json
+  content: |-
+    {
+      "input": {
+        "name": "New Computer",
+        "serial": "",
+        "otherserial": "",
+        "comment": ""
+      }
+    }

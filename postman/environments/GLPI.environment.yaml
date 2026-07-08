@@ -1,0 +1,20 @@
+name: GLPI Environment
+values:
+  - key: base_url
+    value: 'https://localhost/apirest.php'
+  - key: app_token
+    value: ''
+  - key: session_token
+    value: ''
+  - key: basic_auth
+    value: ''
+  - key: computer_id
+    value: '1'
+  - key: peripheral_id
+    value: '1'
+  - key: monitor_id
+    value: '1'
+  - key: glpi
+    value: ''
+  - key: GLPI_PASSWORD
+    value: ''

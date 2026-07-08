@@ -1,0 +1,8 @@
+$kind: http-request
+name: Get Monitor
+method: GET
+url: "{{base_url}}/Monitor/{{monitor_id}}"
+headers:
+  Session-Token: "{{session_token}}"
+  App-Token: "{{app_token}}"
+  Content-Type: application/json

@@ -1,0 +1,21 @@
+$kind: http-request
+name: Add Peripheral
+method: POST
+url: '{{base_url}}/Peripheral'
+headers:
+  - key: Session-Token
+    value: '{{session_token}}'
+  - key: App-Token
+    value: '{{app_token}}'
+  - key: Content-Type
+    value: application/json
+body:
+  type: json
+  content: |-
+    {
+      "input": {
+        "name": "New Peripheral",
+        "serial": "",
+        "comment": ""
+      }
+    }

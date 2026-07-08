@@ -1,0 +1,11 @@
+$kind: http-request
+name: Delete Phone
+method: DELETE
+url: '{{base_url}}/Phone/{{phone_id}}'
+headers:
+  - key: Session-Token
+    value: '{{session_token}}'
+  - key: App-Token
+    value: '{{app_token}}'
+  - key: Content-Type
+    value: application/json
